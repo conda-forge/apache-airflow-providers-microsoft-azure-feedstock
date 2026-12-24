@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-microsoft-azure
-  version: "15.5.0"
+  version: "15.6.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_microsoft_azure-${{ version }}.tar.gz
-  sha256: f6f53c7543ca7999b3e4a349243d1638be438c78e7625c66d56382adda655f51
+  sha256: 0303dead410e8a27df07ad1a7224347f1269e8a072a98b3de6453cf3051efa0c
 
 build:
   noarch: python
